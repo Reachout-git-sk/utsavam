@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Utsavam | Landing page options</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16211B;--muted:#59635D;--bg:#F5F5F0;--gold:#B08A36}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Jost",system-ui,sans-serif}
+.wrap{width:min(1200px,100% - 40px);margin:0 auto;padding:56px 0 72px}
+h1{font:400 clamp(34px,5vw,58px)/1.05 "Marcellus",serif;margin:0}
+.lead{color:var(--muted);max-width:56ch;margin:14px 0 40px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+a.opt{display:block;text-decoration:none;color:inherit;background:#fff;border-radius:8px;overflow:hidden;transition:transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s}
+a.opt:hover{transform:translateY(-4px);box-shadow:0 24px 48px -26px rgba(0,0,0,.45)}
+a.opt:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.thumb{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;gap:8px;overflow:hidden}
+.thumb img{width:27%;border-radius:4px;box-shadow:0 14px 28px -14px rgba(0,0,0,.55)}
+.thumb img:nth-child(2){width:33%}
+.t1{background:#DCE4DD}.t2{background:#FAFAF7;border-bottom:1px solid #eee}.t3{background:radial-gradient(circle at 50% 45%,#5a2230,#2A0C13 70%)}
+.body{padding:20px 22px 26px}
+.body span{font-size:13px;color:var(--gold);font-weight:600}
+.body h2{font:400 26px/1.15 "Marcellus",serif;margin:4px 0 8px}
+.body p{margin:0;color:var(--muted);font-size:15px}
+.note{margin-top:40px;font-size:14px;color:var(--muted);max-width:80ch}
+@media (max-width:860px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Utsavam landing page: three directions</h1>
+  <p class="lead">All three are built for selling online: product cards with add to bag, shop by colour, shop by category, a newsletter and a full store footer. Instagram is there to follow, not to order. Open each on your phone and laptop, then pick one, or mix parts from different options.</p>
+  <div class="grid">
+    <a class="opt" href="option-1-heritage-green.html"><div class="thumb t1"><img src="assets/img/k-maroon-600.webp" alt=""><img src="assets/img/k-teal-600.webp" alt=""><img src="assets/img/k-ivory-600.webp" alt=""></div>
+      <div class="body"><span>Option 1</span><h2>Heritage Green</h2><p>Light and calm, in your logo's green and gold. The hero is a colour picker: tap a colour and the kurta, page tint and price change, with add to bag right there.</p></div></a>
+    <a class="opt" href="option-2-editorial.html"><div class="thumb t2"><img src="assets/img/k-haldi-600.webp" alt=""><img src="assets/img/k-maroon-600.webp" alt=""><img src="assets/img/k-navy-600.webp" alt=""></div>
+      <div class="body"><span>Option 2</span><h2>Editorial</h2><p>Fashion-magazine look in black and white. A giant wordmark shrinks into the menu, then the page changes colour with each featured kurta as you scroll.</p></div></a>
+    <a class="opt" href="option-3-festival-night.html"><div class="thumb t3"><img src="assets/img/k-sage-600.webp" alt=""><img src="assets/img/k-haldi-600.webp" alt=""><img src="assets/img/k-pink-600.webp" alt=""></div>
+      <div class="body"><span>Option 3</span><h2>Festival Night</h2><p>Deep maroon and marigold. Seven kurtas fan out like cards, new arrivals slide sideways as you scroll, and you can shop by occasion.</p></div></a>
+  </div>
+  <p class="note">Placeholders to replace before launch: logo, prices, Instagram handle, email address, and the newsletter (not connected to a mailing service yet). The bag is a demo until we connect a real store and checkout.</p>
+</div>
+</body>
+</html>

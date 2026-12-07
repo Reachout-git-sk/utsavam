@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Utsavam | Tradition, tailored</title>
+<meta name="description" content="Shop Utsavam men's kurtas online: festive and everyday kurtas in a growing range of colours, delivered to your door.">
+<meta name="theme-color" content="#FAFAF7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 48%27%3E%3Cg fill=%27none%27 stroke=%27%23B08A36%27 stroke-width=%273%27 stroke-linecap=%27round%27%3E%3Cpath d=%27M6 14v13a14 14 0 0 0 28 0V14M13 14v12a7 7 0 0 0 14 0V14M20 10v22%27/%3E%3C/g%3E%3Ccircle cx=%2720%27 cy=%275%27 r=%273%27 fill=%27%23B08A36%27/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/img/k-maroon.webp" fetchpriority="high">
+<script>
+  // Motion only when the visitor allows it; if the animation library fails to load, show everything.
+  if (matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+    document.documentElement.classList.add('anim');
+    setTimeout(function () { if (!window.gsap) document.documentElement.classList.remove('anim'); }, 4000);
+  }
+</script>
+<link rel="stylesheet" href="assets/css/base.css">
+<style>
+
+:root{--bg:#FAFAF7;--surface:#FFFFFF;--surface-2:#EFEEE8;--ink:#1A1B17;--muted:#5E605A;--line:rgba(26,27,23,.12);
+  --accent:#1A1B17;--accent-ink:#FAFAF7;--gold:#A8853A;--radius:2px;
+  --display:"Bodoni Moda",Didot,Georgia,serif;--body:"Manrope",system-ui,sans-serif;--h2:clamp(36px,4.6vw,68px)}
+h1,h2,h3{letter-spacing:-.01em}
+
+/* nav: links left, wordmark centre, icons right */
+.nav-in{grid-template-columns:1fr auto 1fr}
+.nav-links{grid-column:1;grid-row:1;justify-content:flex-start}
+.logo{grid-column:2;grid-row:1;font-size:22px;letter-spacing:.22em}
+.nav-actions{grid-column:3;grid-row:1;justify-self:end}
+.menu-btn{grid-column:1;grid-row:1}
+@media (max-width:900px){.logo{font-size:18px}}
+
+/* the big wordmark that docks into the nav */
+.bigword{font-family:var(--display);font-size:clamp(52px,14vw,250px);line-height:.82;letter-spacing:.22em;padding-left:.22em;text-align:center;white-space:nowrap;margin:0;color:var(--ink);pointer-events:none}
+.anim .bigword{position:fixed;left:0;right:0;top:calc(var(--navh) + 2.5vw);z-index:90;will-change:transform}
+.anim .nav .logo{opacity:0}
+.hero{padding-top:2.5vw}
+.hero-spacer{height:calc(clamp(52px,14vw,250px)*.82)}
+.hero-row{display:grid;grid-template-columns:1fr 1.15fr .8fr;gap:var(--gut);align-items:end;margin-top:clamp(28px,4vw,56px);padding-bottom:clamp(64px,8vw,110px)}
+.hero h1{font-size:clamp(40px,4.6vw,76px);max-width:10ch}
+.hero-sub{margin-top:1.3rem;max-width:34ch;color:var(--muted)}
+.hero-cta{margin-top:1.8rem;display:flex;gap:.7rem;flex-wrap:wrap}
+.ph{overflow:hidden;border-radius:var(--radius);background:var(--surface-2)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.hero-main{aspect-ratio:4/5}
+.hero-side{aspect-ratio:4/5;margin-bottom:16%}
+.hero-cap{display:flex;justify-content:space-between;font-size:14px;margin-top:.7rem;color:var(--muted)}
+@media (max-width:900px){
+  .hero-row{grid-template-columns:1fr;gap:24px}
+  .hero-side{display:none}
+  .hero-main-wrap{order:-1}
+  .hero-cta .btn{flex:1}
+}
+
+/* colour story */
+.cstory{position:relative}
+.panel{display:grid;grid-template-columns:1fr 1fr;gap:var(--gut);align-items:center;padding:clamp(48px,7vw,96px) var(--gut);background:var(--pbg);color:var(--pfg)}
+.panel-media{aspect-ratio:4/5;max-height:74svh;overflow:hidden;border-radius:var(--radius);justify-self:center;width:100%;max-width:520px}
+.panel-media img{width:100%;height:100%;object-fit:cover}
+.panel-kicker{font-size:14px;font-weight:600;opacity:.75}
+.panel h2{font-size:clamp(52px,7.5vw,128px);margin-top:.5rem}
+.panel-copy{margin-top:1.1rem;max-width:32ch;font-size:clamp(17px,1.3vw,20px);line-height:1.55}
+.panel-price{margin-top:1.2rem;font-size:20px;font-weight:600}
+.panel-cta{margin-top:1.6rem;display:flex;gap:.7rem;flex-wrap:wrap}
+.panel .btn{background:transparent;color:inherit;border-color:currentColor}
+.panel .btn:hover{box-shadow:none;background:color-mix(in srgb,currentColor 12%,transparent)}
+.cstory-bg{display:none}
+.anim .cstory{height:100svh;overflow:hidden}
+.anim .cstory-bg{display:block;position:absolute;inset:0}
+.anim .panel{position:absolute;inset:0;background:transparent;color:inherit;padding-top:clamp(24px,4vh,48px);padding-bottom:clamp(24px,4vh,48px)}
+.anim .panel~.panel .panel-text{visibility:hidden}
+.anim .panel~.panel .panel-media{clip-path:inset(100% 0 0 0)}
+.cstory-count{position:absolute;right:var(--gut);bottom:clamp(20px,4vh,40px);font-size:14px;font-weight:600;display:none;z-index:2}
+.anim .cstory-count{display:block}
+@media (max-width:900px){
+  .panel{grid-template-columns:1fr;gap:16px}
+  .panel-media{max-height:none;max-width:none}
+  .anim .panel{align-content:start}
+  .anim .panel-media{height:44svh;aspect-ratio:auto}
+  .panel h2{font-size:clamp(42px,12vw,60px)}
+  .panel-copy{font-size:16px;margin-top:.6rem}
+  .panel-price{margin-top:.6rem}
+  .panel-cta{margin-top:1rem}
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <!-- Placeholder mark: replace with the real Utsavam logo -->
+  <symbol id="i-mark" viewBox="0 0 40 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="20" cy="5" r="2.8" fill="currentColor" stroke="none"/><path d="M6 14v13a14 14 0 0 0 28 0V14"/><path d="M13 14v12a7 7 0 0 0 14 0V14"/><path d="M20 10v22"/></g></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".7" fill="currentColor"/></g></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></g></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></g></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></g></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="8" width="18" height="8" rx="1.5"/><path d="M7 8v3M11 8v4M15 8v3M19 8v4"/></g></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></g></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M4 7l8 6 8-6"/></g></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5z" fill="currentColor"/></symbol>
+</svg>
+<header class="nav">
+  <div class="wrap nav-in">
+    <button class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="icon"><use href="#i-menu"/></svg></button>
+    <a class="logo" href="#top" aria-label="Utsavam home"><span>UTSAVAM</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#new">New arrivals</a><a href="#categories">Festive</a><a href="#categories">Everyday</a><a href="#colours">Colours</a><a href="#story">Our story</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="icon-btn search" href="#new" aria-label="Search"><svg class="icon"><use href="#i-search"/></svg></a>
+      <a class="icon-btn bag" href="#new" aria-label="Bag, 0 items"><svg class="icon"><use href="#i-bag"/></svg><span class="bag-count">0</span></a>
+    </div>
+  </div>
+</header>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-bg"></div>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="drawer-top"><span class="logo">UTSAVAM</span><button class="icon-btn drawer-close" type="button" aria-label="Close menu"><svg class="icon"><use href="#i-close"/></svg></button></div>
+    <nav aria-label="Mobile"><a href="#new">New arrivals</a><a href="#categories">Festive kurtas</a><a href="#categories">Everyday kurtas</a><a href="#colours">Shop by colour</a><a href="#story">Our story</a></nav>
+    <div class="drawer-foot"><a href="https://www.instagram.com/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-ig"/></svg>Follow @utsavam</a><a href="mailto:hello@utsavam.in"><svg class="icon"><use href="#i-mail"/></svg>hello@utsavam.in</a></div>
+  </div>
+</div>
+<main id="main">
+<section class="hero" id="top" data-hero>
+  <p class="bigword" aria-hidden="true">UTSAVAM</p>
+  <div class="wrap">
+    <div class="hero-row">
+      <div class="hero-text">
+        <h1><span class="m"><span>Tradition,</span></span><span class="m"><span>tailored.</span></span></h1>
+        <p class="hero-sub rv">Festive and everyday kurtas in a growing range of colours. Order online and we deliver to your door.</p>
+        <div class="hero-cta rv"><a class="btn" href="#new">Shop new arrivals</a><a class="btn ghost" href="#colours">Shop by colour</a></div>
+      </div>
+      <div class="hero-main-wrap"><div class="ph hero-main"><img data-speed="-6" src="assets/img/k-maroon.webp" srcset="assets/img/k-maroon-600.webp 600w, assets/img/k-maroon.webp 1024w" sizes="(max-width:900px) 100vw, 40vw" width="1024" height="1280" alt="Maroon kurta, folded" fetchpriority="high"></div>
+        <p class="hero-cap"><span>Maroon Kurta</span><span>₹2,699</span></p></div>
+      <div class="ph hero-side mask"><img data-speed="8" src="assets/img/k-ivory-600.webp" width="600" height="750" alt="Ivory kurta, folded" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+<section class="services" aria-label="Why shop with us">
+  <div class="wrap services-in">
+    <div class="svc rv"><svg class="icon"><use href="#i-lock"/></svg><div><strong>Secure checkout</strong><span>Pay safely online</span></div></div>
+    <div class="svc rv"><svg class="icon"><use href="#i-ruler"/></svg><div><strong>Find your fit</strong><span>Size guide on every kurta</span></div></div>
+    <div class="svc rv"><svg class="icon"><use href="#i-truck"/></svg><div><strong>Delivered to you</strong><span>Shipped to your door</span></div></div>
+    <div class="svc rv"><svg class="icon"><use href="#i-mail"/></svg><div><strong>Here to help</strong><span>Write to us any time</span></div></div>
+  </div>
+</section>
+<section class="cstory" id="featured" aria-label="Featured colours">
+  <div class="cstory-bg"></div>
+<article class="panel" style="--pbg:#0E5A64;--pfg:#F6F1E4" data-bg="#0E5A64" data-fg="#F6F1E4">
+  <div class="panel-media"><img src="assets/img/k-teal-600.webp" srcset="assets/img/k-teal-600.webp 600w, assets/img/k-teal.webp 1024w" sizes="(max-width:900px) 100vw, 45vw" width="600" height="750" alt="Peacock Teal kurta, folded" loading="lazy" decoding="async"></div>
+  <div class="panel-text"><p class="panel-kicker">Featured colour</p><h2>Peacock Teal</h2><p class="panel-copy">Deep and rich, made for evening celebrations.</p><p class="panel-price">₹2,499</p>
+    <div class="panel-cta"><button class="btn" type="button" data-add data-name="Peacock Teal Kurta"><svg class="icon"><use href="#i-bag"/></svg>Add to bag</button><a class="btn" href="#new">View details</a></div></div>
+</article>
+<article class="panel" style="--pbg:#5A1A26;--pfg:#F6EDE4" data-bg="#5A1A26" data-fg="#F6EDE4">
+  <div class="panel-media"><img src="assets/img/k-maroon-600.webp" srcset="assets/img/k-maroon-600.webp 600w, assets/img/k-maroon.webp 1024w" sizes="(max-width:900px) 100vw, 45vw" width="600" height="750" alt="Maroon kurta, folded" loading="lazy" decoding="async"></div>
+  <div class="panel-text"><p class="panel-kicker">Featured colour</p><h2>Maroon</h2><p class="panel-copy">A festive classic for weddings and Diwali nights.</p><p class="panel-price">₹2,699</p>
+    <div class="panel-cta"><button class="btn" type="button" data-add data-name="Maroon Kurta"><svg class="icon"><use href="#i-bag"/></svg>Add to bag</button><a class="btn" href="#new">View details</a></div></div>
+</article>
+<article class="panel" style="--pbg:#E3A11B;--pfg:#1B1A12" data-bg="#E3A11B" data-fg="#1B1A12">
+  <div class="panel-media"><img src="assets/img/k-haldi-600.webp" srcset="assets/img/k-haldi-600.webp 600w, assets/img/k-haldi.webp 1024w" sizes="(max-width:900px) 100vw, 45vw" width="600" height="750" alt="Haldi kurta, folded" loading="lazy" decoding="async"></div>
+  <div class="panel-text"><p class="panel-kicker">Featured colour</p><h2>Haldi</h2><p class="panel-copy">Bright and warm, for haldi mornings and pujas.</p><p class="panel-price">₹1,899</p>
+    <div class="panel-cta"><button class="btn" type="button" data-add data-name="Haldi Yellow Kurta"><svg class="icon"><use href="#i-bag"/></svg>Add to bag</button><a class="btn" href="#new">View details</a></div></div>
+</article>
+<article class="panel" style="--pbg:#E8DFCB;--pfg:#1B1A17" data-bg="#E8DFCB" data-fg="#1B1A17">
+  <div class="panel-media"><img src="assets/img/k-ivory-600.webp" srcset="assets/img/k-ivory-600.webp 600w, assets/img/k-ivory.webp 1024w" sizes="(max-width:900px) 100vw, 45vw" width="600" height="750" alt="Ivory kurta, folded" loading="lazy" decoding="async"></div>
+  <div class="panel-text"><p class="panel-kicker">Featured colour</p><h2>Ivory</h2><p class="panel-copy">Clean and light, for day functions and everyday wear.</p><p class="panel-price">₹1,599</p>
+    <div class="panel-cta"><button class="btn" type="button" data-add data-name="Ivory Kurta"><svg class="icon"><use href="#i-bag"/></svg>Add to bag</button><a class="btn" href="#new">View details</a></div></div>
+</article>
+<article class="panel" style="--pbg:#1E2A45;--pfg:#EEF0F5" data-bg="#1E2A45" data-fg="#EEF0F5">
+  <div class="panel-media"><img src="assets/img/k-navy-600.webp" srcset="assets/img/k-navy-600.webp 600w, assets/img/k-navy.webp 1024w" sizes="(max-width:900px) 100vw, 45vw" width="600" height="750" alt="Navy kurta, folded" loading="lazy" decoding="async"></div>
+  <div class="panel-text"><p class="panel-kicker">Featured colour</p><h2>Navy</h2><p class="panel-copy">Quiet and sharp, from family dinners to evening events.</p><p class="panel-price">₹1,799</p>
+    <div class="panel-cta"><button class="btn" type="button" data-add data-name="Navy Blue Kurta"><svg class="icon"><use href="#i-bag"/></svg>Add to bag</button><a class="btn" href="#new">View details</a></div></div>
+</article>
+  <p class="cstory-count" aria-hidden="true"><span class="cur">1</span> / 5</p>
+</section>
+<section class="sec" id="colours">
+  <div class="wrap">
+    <div class="sec-head"><h2><span class="m"><span>And many more colours</span></span></h2><p class="rv">Every kurta comes in its own shade, with new colours added every season.</p></div>
+    <ul class="swatch-tiles">
+<li class="rv"><a href="#new"><span class="arch"><img src="assets/img/k-teal-600.webp" srcset="assets/img/k-teal-600.webp 600w, assets/img/k-teal.webp 1024w" sizes="(max-width:900px) 40vw, 18vw" width="600" height="750" alt="Peacock Teal kurta, folded" loading="lazy" decoding="async"></span><span class="st-name"><span class="dot" style="--c:#0F6C78"></span>Peacock Teal</span></a></li>
+<li class="rv"><a href="#new"><span class="arch"><img src="assets/img/k-maroon-600.webp" srcset="assets/img/k-maroon-600.webp 600w, assets/img/k-maroon.webp 1024w" sizes="(max-width:900px) 40vw, 18vw" width="600" height="750" alt="Maroon kurta, folded" loading="lazy" decoding="async"></span><span class="st-name"><span class="dot" style="--c:#6E1F2C"></span>Maroon</span></a></li>
+<li class="rv"><a href="#new"><span class="arch"><img src="assets/img/k-haldi-600.webp" srcset="assets/img/k-haldi-600.webp 600w, assets/img/k-haldi.webp 1024w" sizes="(max-width:900px) 40vw, 18vw" width="600" height="750" alt="Haldi kurta, folded" loading="lazy" decoding="async"></span><span class="st-name"><span class="dot" style="--c:#E3A11B"></span>Haldi</span></a></li>
+<li class="rv"><a href="#new"><span class="arch"><img src="assets/img/k-ivory-600.webp" srcset="assets/img/k-ivory-600.webp 600w, assets/img/k-ivory.webp 1024w" sizes="(max-width:900px) 40vw, 18vw" width="600" height="750" alt="Ivory kurta, folded" loading="lazy" decoding="async"></span><span class="st-name"><span class="dot" style="--c:#ECE3CE"></span>Ivory</span></a></li>
+<li class="rv"><a href="#new"><span class="arch"><img src="assets/img/k-sage-600.webp" srcset="assets/img/k-sage-600.webp 600w, assets/img/k-sage.webp 1024w" sizes="(max-width:900px) 40vw, 18vw" width="600" height="750" alt="Sage kurta, folded" loading="lazy" decoding="async"></span><span class="st-name"><span class="dot" style="--c:#93AE9A"></span>Sage</span></a></li>
+<li class="rv"><a href="#new"><span class="arch"><img src="assets/img/k-navy-600.webp" srcset="assets/img/k-navy-600.webp 600w, assets/img/k-navy.webp 1024w" sizes="(max-width:900px) 40vw, 18vw" width="600" height="750" alt="Navy kurta, folded" loading="lazy" decoding="async"></span><span class="st-name"><span class="dot" style="--c:#22304F"></span>Navy</span></a></li>
+<li class="rv"><a href="#new"><span class="arch"><img src="assets/img/k-peach-600.webp" srcset="assets/img/k-peach-600.webp 600w, assets/img/k-peach.webp 1024w" sizes="(max-width:900px) 40vw, 18vw" width="600" height="750" alt="Peach kurta, folded" loading="lazy" decoding="async"></span><span class="st-name"><span class="dot" style="--c:#E2AA7C"></span>Peach</span></a></li>
+<li class="rv"><a href="#new"><span class="arch"><img src="assets/img/k-pink-600.webp" srcset="assets/img/k-pink-600.webp 600w, assets/img/k-pink.webp 1024w" sizes="(max-width:900px) 40vw, 18vw" width="600" height="750" alt="Onion Pink kurta, folded" loading="lazy" decoding="async"></span><span class="st-name"><span class="dot" style="--c:#D9A2A4"></span>Onion Pink</span></a></li>
+<li class="rv"><a href="#new"><span class="arch"><img src="assets/img/k-black-600.webp" srcset="assets/img/k-black-600.webp 600w, assets/img/k-black.webp 1024w" sizes="(max-width:900px) 40vw, 18vw" width="600" height="750" alt="Black kurta, folded" loading="lazy" decoding="async"></span><span class="st-name"><span class="dot" style="--c:#232323"></span>Black</span></a></li>
+<li class="rv"><a href="#new"><span class="arch"><img src="assets/img/k-wine-600.webp" srcset="assets/img/k-wine-600.webp 600w, assets/img/k-wine.webp 1024w" sizes="(max-width:900px) 40vw, 18vw" width="600" height="750" alt="Wine kurta, folded" loading="lazy" decoding="async"></span><span class="st-name"><span class="dot" style="--c:#4E1A33"></span>Wine</span></a></li>
+    </ul>
+    <p class="tiles-note rv">More colours are added every season.</p>
+  </div>
+</section>
+<section class="sec" id="new">
+  <div class="wrap">
+    <div class="sec-head"><h2><span class="m"><span>New arrivals</span></span></h2><p class="rv">The latest kurtas, festive and everyday. <a class="link" href="#colours">See every colour</a></p></div>
+    <div class="grid">
+<article class="p-card rv">
+  <div class="p-frame"><a class="p-media" href="#new"><img src="assets/img/k-teal-600.webp" srcset="assets/img/k-teal-600.webp 600w, assets/img/k-teal.webp 1024w" sizes="(max-width:900px) 50vw, 25vw" width="600" height="750" alt="Peacock Teal kurta, folded" loading="lazy" decoding="async"><span class="p-badge">New</span></a>
+  <button class="p-add" type="button" data-add data-name="Peacock Teal Kurta"><svg class="icon"><use href="#i-bag"/></svg>Add to bag</button></div>
+  <div class="p-info"><div><h3><a href="#new">Peacock Teal Kurta</a></h3><p class="p-sub">Festive</p></div><p class="p-price">₹2,499</p></div>
+</article>
+<article class="p-card rv">
+  <div class="p-frame"><a class="p-media" href="#new"><img src="assets/img/k-maroon-600.webp" srcset="assets/img/k-maroon-600.webp 600w, assets/img/k-maroon.webp 1024w" sizes="(max-width:900px) 50vw, 25vw" width="600" height="750" alt="Maroon kurta, folded" loading="lazy" decoding="async"><span class="p-badge">New</span></a>
+  <button class="p-add" type="button" data-add data-name="Maroon Kurta"><svg class="icon"><use href="#i-bag"/></svg>Add to bag</button></div>
+  <div class="p-info"><div><h3><a href="#new">Maroon Kurta</a></h3><p class="p-sub">Festive</p></div><p class="p-price">₹2,699</p></div>
+</article>
+<article class="p-card rv">
+  <div class="p-frame"><a class="p-media" href="#new"><img src="assets/img/k-ivory-600.webp" srcset="assets/img/k-ivory-600.webp 600w, assets/img/k-ivory.webp 1024w" sizes="(max-width:900px) 50vw, 25vw" width="600" height="750" alt="Ivory kurta, folded" loading="lazy" decoding="async"></a>
+  <button class="p-add" type="button" data-add data-name="Ivory Kurta"><svg class="icon"><use href="#i-bag"/></svg>Add to bag</button></div>
+  <div class="p-info"><div><h3><a href="#new">Ivory Kurta</a></h3><p class="p-sub">Everyday</p></div><p class="p-price">₹1,599</p></div>
+</article>
+<article class="p-card rv">
+  <div class="p-frame"><a class="p-media" href="#new"><img src="assets/img/k-navy-600.webp" srcset="assets/img/k-navy-600.webp 600w, assets/img/k-navy.webp 1024w" sizes="(max-width:900px) 50vw, 25vw" width="600" height="750" alt="Navy kurta, folded" loading="lazy" decoding="async"><span class="p-badge">New</span></a>
+  <button class="p-add" type="button" data-add data-name="Navy Blue Kurta"><svg class="icon"><use href="#i-bag"/></svg>Add to bag</button></div>
+  <div class="p-info"><div><h3><a href="#new">Navy Blue Kurta</a></h3><p class="p-sub">Everyday</p></div><p class="p-price">₹1,799</p></div>
+</article>
+<article class="p-card rv">
+  <div class="p-frame"><a class="p-media" href="#new"><img src="assets/img/k-haldi-600.webp" srcset="assets/img/k-haldi-600.webp 600w, assets/img/k-haldi.webp 1024w" sizes="(max-width:900px) 50vw, 25vw" width="600" height="750" alt="Haldi kurta, folded" loading="lazy" decoding="async"></a>
+  <button class="p-add" type="button" data-add data-name="Haldi Yellow Kurta"><svg class="icon"><use href="#i-bag"/></svg>Add to bag</button></div>
+  <div class="p-info"><div><h3><a href="#new">Haldi Yellow Kurta</a></h3><p class="p-sub">Festive</p></div><p class="p-price">₹1,899</p></div>
+</article>
+<article class="p-card rv">
+  <div class="p-frame"><a class="p-media" href="#new"><img src="assets/img/k-pink-600.webp" srcset="assets/img/k-pink-600.webp 600w, assets/img/k-pink.webp 1024w" sizes="(max-width:900px) 50vw, 25vw" width="600" height="750" alt="Onion Pink kurta, folded" loading="lazy" decoding="async"></a>
+  <button class="p-add" type="button" data-add data-name="Onion Pink Kurta"><svg class="icon"><use href="#i-bag"/></svg>Add to bag</button></div>
+  <div class="p-info"><div><h3><a href="#new">Onion Pink Kurta</a></h3><p class="p-sub">Everyday</p></div><p class="p-price">₹1,699</p></div>
+</article>
+<article class="p-card rv">
+  <div class="p-frame"><a class="p-media" href="#new"><img src="assets/img/k-sage-600.webp" srcset="assets/img/k-sage-600.webp 600w, assets/img/k-sage.webp 1024w" sizes="(max-width:900px) 50vw, 25vw" width="600" height="750" alt="Sage kurta, folded" loading="lazy" decoding="async"></a>
+  <button class="p-add" type="button" data-add data-name="Sage Green Kurta"><svg class="icon"><use href="#i-bag"/></svg>Add to bag</button></div>
+  <div class="p-info"><div><h3><a href="#new">Sage Green Kurta</a></h3><p class="p-sub">Festive</p></div><p class="p-price">₹2,299</p></div>
+</article>
+<article class="p-card rv">
+  <div class="p-frame"><a class="p-media" href="#new"><img src="assets/img/k-black-600.webp" srcset="assets/img/k-black-600.webp 600w, assets/img/k-black.webp 1024w" sizes="(max-width:900px) 50vw, 25vw" width="600" height="750" alt="Black kurta, folded" loading="lazy" decoding="async"></a>
+  <button class="p-add" type="button" data-add data-name="Black Kurta"><svg class="icon"><use href="#i-bag"/></svg>Add to bag</button></div>
+  <div class="p-info"><div><h3><a href="#new">Black Kurta</a></h3><p class="p-sub">Everyday</p></div><p class="p-price">₹1,799</p></div>
+</article>
+    </div>
+  </div>
+</section>
+<section class="sec" id="categories" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2><span class="m"><span>Shop by category</span></span></h2></div>
+    <div class="cats" style="--cols:2">
+<a class="cat mask" href="#new" style="aspect-ratio:5/4"><img src="assets/img/k-wine-600.webp" srcset="assets/img/k-wine-600.webp 600w, assets/img/k-wine.webp 1024w" sizes="(max-width:900px) 50vw, 50vw" width="600" height="750" alt="Wine kurta, folded" loading="lazy" decoding="async"><div class="cat-txt"><h3>Festive kurtas</h3><span class="go" aria-hidden="true"><svg class="icon"><use href="#i-arrow"/></svg></span></div></a>
+<a class="cat mask" href="#new" style="aspect-ratio:5/4"><img src="assets/img/k-peach-600.webp" srcset="assets/img/k-peach-600.webp 600w, assets/img/k-peach.webp 1024w" sizes="(max-width:900px) 50vw, 50vw" width="600" height="750" alt="Peach kurta, folded" loading="lazy" decoding="async"><div class="cat-txt"><h3>Everyday kurtas</h3><span class="go" aria-hidden="true"><svg class="icon"><use href="#i-arrow"/></svg></span></div></a>
+    </div>
+  </div>
+</section>
+<section class="sec" id="story">
+  <div class="wrap story-grid">
+    <div class="story-media mask"><img src="assets/img/k-navy-600.webp" srcset="assets/img/k-navy-600.webp 600w, assets/img/k-navy.webp 1024w" sizes="(max-width:900px) 100vw, 50vw" width="600" height="750" alt="Navy kurta, folded" loading="lazy" decoding="async"></div>
+    <div><h2><span class="m"><span>Essence of</span></span><span class="m"><span>tradition</span></span></h2><p class="rv">Utsavam means celebration. We design kurtas for the days that bring everyone together: festivals, weddings, family functions, and the everyday in between. Order online and we deliver to your door.</p><a class="btn rv" href="#new">Shop the collection</a></div>
+  </div>
+</section>
+<section class="news" aria-label="Newsletter">
+  <div class="wrap news-in">
+    <div><h2>Be the first to see new colours</h2><p>New drops, festive edits and early access, straight to your inbox.</p></div>
+    <form class="news-form" novalidate>
+      <label class="sr" for="news-email">Email address</label>
+      <input id="news-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+      <button class="btn" type="submit">Subscribe</button>
+      <p class="news-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+<section class="sec insta" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2><span class="m"><span>Follow us</span></span></h2><a class="btn ghost rv" href="https://www.instagram.com/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-ig"/></svg>@utsavam</a></div>
+    <div class="insta-grid rv">
+<a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Utsavam on Instagram"><img src="assets/img/k-teal-600.webp" srcset="assets/img/k-teal-600.webp 600w, assets/img/k-teal.webp 1024w" sizes="(max-width:900px) 33vw, 16vw" width="600" height="750" alt="Peacock Teal kurta, folded" loading="lazy" decoding="async"></a>
+<a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Utsavam on Instagram"><img src="assets/img/k-haldi-600.webp" srcset="assets/img/k-haldi-600.webp 600w, assets/img/k-haldi.webp 1024w" sizes="(max-width:900px) 33vw, 16vw" width="600" height="750" alt="Haldi kurta, folded" loading="lazy" decoding="async"></a>
+<a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Utsavam on Instagram"><img src="assets/img/k-navy-600.webp" srcset="assets/img/k-navy-600.webp 600w, assets/img/k-navy.webp 1024w" sizes="(max-width:900px) 33vw, 16vw" width="600" height="750" alt="Navy kurta, folded" loading="lazy" decoding="async"></a>
+<a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Utsavam on Instagram"><img src="assets/img/k-pink-600.webp" srcset="assets/img/k-pink-600.webp 600w, assets/img/k-pink.webp 1024w" sizes="(max-width:900px) 33vw, 16vw" width="600" height="750" alt="Onion Pink kurta, folded" loading="lazy" decoding="async"></a>
+<a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Utsavam on Instagram"><img src="assets/img/k-maroon-600.webp" srcset="assets/img/k-maroon-600.webp 600w, assets/img/k-maroon.webp 1024w" sizes="(max-width:900px) 33vw, 16vw" width="600" height="750" alt="Maroon kurta, folded" loading="lazy" decoding="async"></a>
+<a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Utsavam on Instagram"><img src="assets/img/k-sage-600.webp" srcset="assets/img/k-sage-600.webp 600w, assets/img/k-sage.webp 1024w" sizes="(max-width:900px) 33vw, 16vw" width="600" height="750" alt="Sage kurta, folded" loading="lazy" decoding="async"></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand"><span class="logo"><svg class="mark"><use href="#i-mark"/></svg>UTSAVAM</span><p>Essence of tradition. Kurtas for every celebration, delivered to your door.</p>
+        <div class="foot-social"><a class="icon-btn" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="#i-ig"/></svg></a><a class="icon-btn" href="mailto:hello@utsavam.in" aria-label="Email us"><svg class="icon"><use href="#i-mail"/></svg></a></div></div>
+      <div><h4>Shop</h4><ul><li><a href="#new">New arrivals</a></li><li><a href="#categories">Festive kurtas</a></li><li><a href="#categories">Everyday kurtas</a></li><li><a href="#colours">Shop by colour</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="#top">Size guide</a></li><li><a href="#top">Shipping</a></li><li><a href="#top">Returns and exchanges</a></li><li><a href="#top">Track your order</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="mailto:hello@utsavam.in">hello@utsavam.in</a></li><li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li><li><a href="#story">Our story</a></li></ul></div>
+    </div>
+    <div class="foot-base"><span>© <span data-year>2026</span> Utsavam. All rights reserved.</span><span class="foot-legal"><a href="#top">Privacy policy</a> <a href="#top">Terms of use</a></span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"><svg class="icon"><use href="#i-bag"/></svg><span></span></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/js/base.js"></script>
+<script>
+(function () {
+  var U = window.Utsavam;
+  if (!U.motion) return;
+  var big = document.querySelector('.bigword'), logo = document.querySelector('.nav .logo');
+  var spacer = document.createElement('div'); spacer.className = 'hero-spacer'; big.after(spacer);
+
+  gsap.timeline({ defaults: { ease: U.EASE } })
+    .from(big, { yPercent: 40, opacity: 0, duration: 1.4 })
+    .to('.hero .m>span', { y: 0, duration: 1.1, stagger: 0.1 }, 0.35)
+    .to('.hero .rv', { opacity: 1, y: 0, duration: 0.9, stagger: 0.08 }, 0.6)
+    .from('.hero-main', { clipPath: 'inset(100% 0 0 0)', duration: 1.3, ease: 'expo.inOut' }, 0.2)
+    .to('.hero-side', { clipPath: 'inset(0% 0 0 0)', duration: 1.2, ease: 'expo.inOut' }, 0.45);
+
+  // the wordmark shrinks into the nav as you scroll
+  var d;
+  function dock() {
+    var r = logo.getBoundingClientRect();
+    return { s: parseFloat(getComputedStyle(logo).fontSize) / parseFloat(getComputedStyle(big).fontSize),
+             dy: (r.top + r.height / 2) - (big.offsetTop + big.offsetHeight / 2) };
+  }
+  gsap.to(big, {
+    scale: function () { d = dock(); return d.s; }, y: function () { return d.dy; }, ease: 'none',
+    scrollTrigger: { trigger: '.hero', start: 'top top', end: function () { return '+=' + innerHeight * 0.45; }, scrub: 0.5, invalidateOnRefresh: true,
+      onUpdate: function (s) { var done = s.progress > 0.98; gsap.set(big, { autoAlpha: done ? 0 : 1 }); gsap.set(logo, { opacity: done ? 1 : 0 }); } }
+  });
+  gsap.utils.toArray('[data-speed]').forEach(function (im) {
+    gsap.fromTo(im, { yPercent: 0, scale: 1.12 }, { yPercent: +im.dataset.speed, scale: 1.12, ease: 'none',
+      scrollTrigger: { trigger: im.parentElement, start: 'top bottom', end: 'bottom top', scrub: true } });
+  });
+
+  // pinned colour story: each colour rests, then the next one wipes in
+  var story = document.querySelector('.cstory'), panels = gsap.utils.toArray('.panel');
+  var texts = panels.map(function (p) { return p.querySelector('.panel-text'); });
+  var medias = panels.map(function (p) { return p.querySelector('.panel-media'); });
+  var imgs = medias.map(function (m) { return m.querySelector('img'); });
+  var cur = story.querySelector('.cur');
+  gsap.set(story, { color: panels[0].dataset.fg });
+  gsap.set('.cstory-bg', { backgroundColor: panels[0].dataset.bg });
+  gsap.set(texts.slice(1), { autoAlpha: 0, y: 40 });
+  gsap.set(medias.slice(1), { clipPath: 'inset(100% 0 0 0)' });
+  gsap.set(imgs.slice(1), { scale: 1.12 });
+  var tl = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: story, start: 'top top', pin: true, scrub: 0.6,
+    end: function () { return '+=' + innerHeight * (panels.length - 0.4); },
+    onUpdate: function (s) { cur.textContent = Math.min(panels.length, 1 + Math.floor(s.progress * (panels.length - 0.4) + 0.25)); } } });
+  panels.forEach(function (p, i) {
+    if (!i) return;
+    var t = i - 1;
+    tl.to(texts[i - 1], { autoAlpha: 0, y: -40, duration: 0.15 }, t + 0.6)
+      .to('.cstory-bg', { backgroundColor: p.dataset.bg, duration: 0.3 }, t + 0.62)
+      .to(story, { color: p.dataset.fg, duration: 0.3 }, t + 0.62)
+      .to(medias[i], { clipPath: 'inset(0% 0 0 0)', duration: 0.3, ease: 'power2.inOut' }, t + 0.62)
+      .to(imgs[i], { scale: 1, duration: 0.38 }, t + 0.62)
+      .to(texts[i], { autoAlpha: 1, y: 0, duration: 0.15 }, t + 0.85);
+  });
+  tl.to({}, { duration: 0.6 });
+  U.reveals();
+})();
+</script>
+</body>
+</html>
